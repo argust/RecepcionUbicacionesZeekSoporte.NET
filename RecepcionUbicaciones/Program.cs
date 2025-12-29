@@ -18,8 +18,9 @@ builder.Services.AddSingleton<IParserService, ParserService>();
 builder.Services.AddSingleton<ILocationHubService, LocationHubService>();
 
 // Servicios de escucha UDP/TCP
-builder.Services.AddHostedService<UdpListenerService>();
-builder.Services.AddHostedService<TcpListenerService>();
+//builder.Services.AddHostedService<UdpListenerService>();
+//builder.Services.AddHostedService<TcpListenerService>();
+builder.Services.AddHostedService<QueueListenerService>();
 
 // Controllers (opcional para API REST)
 builder.Services.AddControllers();
